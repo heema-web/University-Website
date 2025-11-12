@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>University Website Design</title>
+    <link rel="stylesheet" href="index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css"
+    />
+    <title>University Website Design</title>
+  </head>
+  <body>
+    <section class="sub-header">
+      <nav>
+        <a href="index.html"><img src="images/logo.png" /></a>
+        <div class="nav-links" id="navlinks">
+          <i class="fa fa-times" onclick="hideMenu()"></i>
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+            <li><a href="about.html">ABOUT</a></li>
+            <li><a href="course.html">COURSE</a></li>
+            <li><a href="blog.html ">BLOG</a></li>
+            <li><a href="contact.html">CONTACT</a></li>
+          </ul>
+        </div>
+        <i class="fa fa-bars" onclick="showMenu()"></i>
+      </nav>
+      <h1>Our Certificate & Online Programs For 2025</h1>
+    </section>
+
+    <!------BLOG PAGE CONTENT------->
+
+    <section class="blog-content">
+      <div class="row">
+        <div class="blog-left">
+          <img src="images/certificate.jpg" />
+          <h2>Our Certificate & Online Programs For 2025</h2>
+          <p>
+            The digital world is evolving faster than ever, and our Front-End
+            Development Certificate Program for 2025 is designed to keep you
+            ahead of the curve. This online program helps you master the core
+            languages of the web, HTML, CSS, and JavaScript, which form the
+            foundation of every modern website and application. Whether you're
+            starting from scratch or refining your skills, this course gives you
+            the tools and confidence to create, design, and build real projects
+          </p>
+          <br />
+          <p>
+            Our program focuses on hands-on, practical learning. You won't just
+            read about code, you'll write it, test it, and bring your ideas to
+            life. Through interactive lessons, live projects, and real-world
+            challenges, you'll learn how to structure webpages with HTML, style
+            them beautifully with CSS, and make them come alive with JavaScript.
+            By the end, you'll have a personal portfolio that shows what you can
+            really do.
+          </p>
+          <br />
+          <p>
+            Every learner who completes the program earns an official
+            certificate of completion, a symbol of your hard work and growing
+            expertise in front-end development. This certificate can be shared
+            on LinkedIn, added to your resume, or used to attract clients and
+            employers who value practical, demonstrable skills. It's not just a
+            document, it's proof that you're ready to step into the tech world
+            with confidence.
+          </p>
+          <br />
+          <p>
+            Our 2025 program is built for flexibility, creativity, and
+            connection. You'll join a supportive online community of coders,
+            mentors, and innovators who are all building something new together.
+            Whether your goal is to become a front-end developer, start a
+            freelance career, or simply understand how the web really works,
+            this is your chance to begin. Code your future, one tag, one style,
+            one script at a time.
+          </p>
+
+          <div class="comment-box">
+            <h3>Leave a Comment</h3>
+            <form class="comment-form">
+              <input type="text" placeholder="Enter Name" />
+              <input type="email" placeholder="Enter Email" />
+              <textarea rows="5" placeholder="Your Comment"> </textarea>
+              <button type="submit" class="hero-btn red-btn">
+                Post Comment
+              </button>
+            </form>
+          </div>
+        </div>
+        <div class="blog-right">
+          <h3>Post Categories</h3>
+          <div>
+            <span>Front-End Development</span>
+            <span>21</span>
+          </div>
+          <div>
+            <span>Back-End Development</span>
+            <span>28</span>
+          </div>
+          <div>
+            <span>Machine Learning</span>
+            <span>15</span>
+          </div>
+          <div>
+            <span>full-stack Development</span>
+            <span>20</span>
+          </div>
+          <div>
+            <span>Mobile app Development</span>
+            <span>21</span>
+          </div>
+          <div>
+            <span>Software Development</span>
+            <span>21</span>
+          </div>
+          <div>
+            <span>web3 % Blockchain Development</span>
+            <span>30</span>
+          </div>
+          <div>
+            <span>Career Growth % Professional Skills</span>
+            <span>10</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!------FOOTER------->
+    <section class="footer">
+      <h4>About Us</h4>
+      <p>
+        We are a modern learning academy empowering students to learn, create,
+        and grow well coding and web development
+        <br />
+        we combine hands-on training with real-world experience to prepare
+        students for success.
+      </p>
+
+      <div class="icons">
+        <i class="fa fa-facebook"></i>
+        <i class="fa fa-twitter"></i>
+        <i class="fa fa-instagram"></i>
+        <i class="fa fa-linkedin"></i>
+      </div>
+      <p>Made with <i class="fa fa-heart"></i> by Heemah Tutorials</p>
+    </section>
+
+    <!------Javascript for Toggle Menu------->
+
+    <script>
+      var navlinks = document.getElementById("navlinks");
+      function showMenu() {
+        navlinks.style.right = "0";
+      }
+      function hideMenu() {
+        navlinks.style.right = "-200px";
+      }
+    </script>
+  </body>
+</html>
